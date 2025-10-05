@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal de Notícias Online</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>📰 Notícias Online</h1>
+            </div>
+            <nav>
+                <button class="nav-btn active" data-category="general" data-country="us">Geral</button>
+                <button class="nav-btn" data-category="technology" data-country="us">Tecnologia</button>
+                <button class="nav-btn" data-category="business" data-country="us">Negócios</button>
+                <button class="nav-btn" data-category="sports" data-country="us">Esportes</button>
+                <button class="nav-btn" data-category="entertainment" data-country="us">Entretenimento</button>
+                <button class="nav-btn" data-category="health" data-country="us">Saúde</button>
+                <button class="nav-btn" data-category="science" data-country="us">Ciência</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h2>Últimas Notícias</h2>
+            <p class="subtitle">Fique por dentro das principais manchetes do mundo</p>
+        </section>
+
+        <div class="filters">
+            <label for="country-select">País:</label>
+            <select id="country-select">
+                <option value="us">🇺🇸 Estados Unidos</option>
+                <option value="gb">🇬🇧 Reino Unido</option>
+                <option value="in">🇮🇳 Índia</option>
+                <option value="au">🇦🇺 Austrália</option>
+                <option value="fr">🇫🇷 França</option>
+                <option value="ru">🇷🇺 Rússia</option>
+            </select>
+
+            <label for="source-select">Fonte Específica:</label>
+            <select id="source-select">
+                <option value="">Todas as fontes</option>
+                <option value="cnn">CNN</option>
+                <option value="bbc-news">BBC News</option>
+                <option value="fox-news">Fox News</option>
+                <option value="google-news">Google News</option>
+            </select>
+        </div>
+
+        <div id="loading" class="loading">
+            <div class="spinner"></div>
+            <p>Carregando notícias...</p>
+        </div>
+
+        <div id="error" class="error" style="display: none;">
+            <p>Erro ao carregar notícias. Tente novamente mais tarde.</p>
+        </div>
+
+        <div id="news-container" class="news-grid">
+            <!-- Notícias serão inseridas aqui via JavaScript -->
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Portal de Notícias Online. Dados fornecidos por NewsAPI.</p>
+            <p>Desenvolvido com HTML, CSS e JavaScript puro.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
